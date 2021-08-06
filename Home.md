@@ -1,3 +1,5 @@
 Welcome to the XpBeacons wiki!
 
-Now go back to the source code and look at the README for your questions
+Here is a list of all the features and how they work.
+
+Here is a detailed list of all the carpet rules.
